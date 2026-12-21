@@ -2,7 +2,7 @@
 
 ## 软件与源码范围
 
-- 原始源码提交：`0e181f679faa2b60d51d236c395e3b778490fce6`。
+- 原始源码提交：`49eca5dbd404b74e7e97a52ad6e0408039913645`。
 - 发布包：`v1.1.2-glass-preview.1` 的 `TO-DO-Glass-Materials-Corrected-arm64.zip`。
 - 本次只修改文档、媒体和仓库展示；应用 `src/`、许可证和安装包不变。
 
